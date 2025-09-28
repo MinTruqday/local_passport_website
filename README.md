@@ -29,4 +29,21 @@ This project demonstrates a website authentication system using Passport.js with
 - `package.json`: Project dependencies
 
 ## License
+
+## Results
+
+Below are screenshots from the `public/results` folder:
+
+### Login
+![Login](public/results/login.png)
+
+### Logout
+![Logout](public/results/logout.png)
+
+### Profile
+![Profile](public/results/profile.png)
+
+### Register
+![Register](public/results/register.png)
+
 MIT
